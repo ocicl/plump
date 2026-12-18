@@ -4,6 +4,6 @@ Practically Lenient and Unimpressive Markup Parser for Common Lisp
 
 |---------+-------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/plump.git |
-| commit  | 45fb7ff                                   |
+| commit  | 8ffdf78                                   |
 | systems | plump plump-dom plump-lexer plump-parser  |
 |---------+-------------------------------------------|  
